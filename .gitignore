@@ -1,0 +1,8 @@
+.env
+**/qwen_client_key.py
+**/user_added_terms.json
+**/.venv/
+**/venv/
+__pycache__/
+*.py[cod]backend - 快捷方式.lnk 
+*.lnk 

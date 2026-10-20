@@ -1,0 +1,15 @@
+[Unit]
+Description=Xiaotong - 文化语境本地化决策引擎 (FastAPI)
+After=network.target
+
+[Service]
+Type=simple
+# 部署路径若不同，这里同步修改
+WorkingDirectory=/opt/xiaotong/backend
+ExecStart=/opt/xiaotong/backend/.venv/bin/python -m uvicorn api.main:app --host 127.0.0.1 --port 9527
+Restart=always
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+
+[Install]
+WantedBy=multi-user.target
