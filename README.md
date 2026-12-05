@@ -75,8 +75,6 @@ DASHSCOPE_API_KEY = ""   ← 把阿里云百炼 Key 粘到引号里，保存，�
 ```
 ├─ 启动小通.bat            ← Windows 双击启动（9527 端口）
 ├─ Start-XiaoTong.bat      ← 同上，ASCII 文件名副本（解压乱码时用这个）
-├─ Start-XiaoTong.bat      ← 同上，ASCII 文件名副本（解压乱码时用这个）
-├─ Start-XiaoTong.bat      ← 同上，ASCII 文件名副本（解压乱码时用这个）
 ├─ 启动小通.sh             ← macOS / Linux 启动
 ├─ .env                    ← 环境变量（Key/数据库，可不填）
 ├─ backend/                ← FastAPI 后端（api / pipeline / generation / evaluation / terminology）
